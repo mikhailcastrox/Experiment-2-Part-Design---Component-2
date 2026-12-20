@@ -32,7 +32,8 @@ RESULT:
 
 The given component was completed.
 
-IMAGE: <img width="1600" height="857" alt="castro1" src="https://github.com/user-attachments/assets/97467c14-a124-49a4-9256-0123312c960f" />
+IMAGE:<img width="1280" height="685" alt="c12" src="https://github.com/user-attachments/assets/ec99c340-1451-4bba-ada3-228a776149b5" />
+>
 
 
 FILE:https://drive.google.com/file/d/1xablnhL2qg2xvRX2Oq_oAfABp4ZErwem/view?usp=drivesdk
